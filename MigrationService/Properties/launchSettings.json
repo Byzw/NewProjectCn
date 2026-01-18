@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "MigrationService": {
+      "commandName": "Project",
+      "commandLineArgs": "1",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      },
+      "dotnetRunMessages": true
+    }
+  }
+}

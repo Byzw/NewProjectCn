@@ -1,0 +1,32 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "網頁端後台 WebAPI",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build NewProjectEIP",
+            "program": "${workspaceFolder}/NewProjectEIP/bin/Debug/net10.0/NewProjectEIP.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/NewProjectEIP",
+            "stopAtEntry": false,
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            },
+            "sourceFileMap": {
+                "/Views": "${workspaceFolder}/NewProjectEIP/Views"
+            }
+        },
+        {
+            "name": "主控 MigrationService (Console)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build MigrationService",
+            "program": "${workspaceFolder}/MigrationService/bin/Debug/net10.0/MigrationService.dll",
+            "args": ["1"],
+            "cwd": "${workspaceFolder}/MigrationService",
+            "console": "internalConsole",
+            "stopAtEntry": false
+        }
+    ]
+}
